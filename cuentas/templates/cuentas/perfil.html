@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Perfil</title></head>
+<body>
+  <h1>Página protegida</h1>
+  <p>Sesión activa de: <strong>{{ user.username }}</strong></p>
+  <p>ID de sesión (fragmento): <strong>{{ sesion }}</strong></p>
+
+  <form method="post" action="{% url 'logout' %}">
+    {% csrf_token %}
+    <button type="submit">Cerrar sesión</button>
+  </form>
+</body>
+</html>

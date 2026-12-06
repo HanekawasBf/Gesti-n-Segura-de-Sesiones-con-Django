@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Entorno virtual
+venv/
+.venv/
+
+# Base de datos local
+db.sqlite3
+
+# Certificado local de HTTPS (lo genera runserver_plus)
+cert.crt
+cert.key
+
+# Variables de entorno
+.env
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
